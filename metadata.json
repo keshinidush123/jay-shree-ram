@@ -1,0 +1,6 @@
+{
+  "name": "LockCraft",
+  "description": "Lock screen customization studio with custom clock typography, interactive widgets, curated and photo wallpapers, and direct lock screen apply.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

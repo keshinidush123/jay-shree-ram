@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">LockCraft</string>
+    <string name="studio_title">LockCraft Studio</string>
+    <string name="preview_fullscreen">Full Preview</string>
+    <string name="apply_lock_screen">Apply</string>
+    <string name="tab_wallpaper">Backdrop</string>
+    <string name="tab_wake">Wake Up</string>
+    <string name="tab_clock">Clock</string>
+    <string name="tab_widgets">Widgets</string>
+    <string name="tab_shortcuts">Shortcuts</string>
+    <string name="tab_presets">Themes</string>
+    <string name="pick_from_gallery">Pick Photo</string>
+    <string name="save_current_preset">Save Current Look</string>
+    <string name="apply_dialog_title">Apply to Device</string>
+    <string name="apply_dialog_subtitle">Choose what to set on your system lock screen</string>
+    <string name="apply_with_design">Set Lock Screen (Backdrop + Clock &amp; Quote)</string>
+    <string name="apply_clean_backdrop">Set Clean Backdrop Only (Lock Screen)</string>
+    <string name="apply_both_screens">Set Clean Backdrop (Home &amp; Lock)</string>
+    <string name="open_system_lock_settings">Open System Lock Settings</string>
+    <string name="swipe_to_unlock_hint">Swipe up to exit preview</string>
+    <string name="aod_toggle_label">Ambient Dim</string>
+    <string name="notifications_toggle_label">Notifs</string>
+    <string name="add_gallery_photo">Add from Gallery</string>
+    <string name="test_wake_animation">Test Wake</string>
+    <string name="simulate_sleep_wake">Sleep &amp; Wake</string>
+    <string name="live_wallpaper_description">Animated lock screen &amp; wake-up wallpaper by LockCraft</string>
+    <string name="apply_live_wallpaper">Set Animated Wake Wallpaper (Live)</string>
+    <string name="custom_widget_label">LockCraft Custom Widget</string>
+    <string name="custom_widget_description">Fully customizable Clock, Battery, Weather, Focus, Music &amp; Note widget for Home and Lock screens</string>
+    <string name="edge_panel_widget_label">LockCraft Edge Panel</string>
+    <string name="edge_panel_widget_description">Customizable Home Screen Edge Panel with Smart Select, Screenshot Crop &amp; Text OCR Copy</string>
+    <string name="edge_smart_select_desc">Open Smart Select</string>
+    <string name="edge_ocr_pick_desc">Pick Screenshot &amp; Copy Text</string>
+    <string name="edge_studio_desc">Customize Edge Panel</string>
+</resources>
